@@ -32,25 +32,6 @@ export const CASE_STUDIES: CaseStudy[] = [
     accent: "amber",
   },
   {
-    id: "enterprise-rag",
-    industry: { ru: "Retail · внутр. база знаний", en: "Retail · internal knowledge base" },
-    title: {
-      ru: "Корпоративный RAG поверх Confluence и SharePoint",
-      en: "Enterprise RAG over Confluence and SharePoint",
-    },
-    summary: {
-      ru: "Индексация регламентов, прайсов и инструкций. Сотрудники ищут ответы в Slack-боте с цитатами из источника.",
-      en: "Indexed policies, price lists, and SOPs. Employees query a Slack bot with source citations.",
-    },
-    metric: {
-      value: "~30 сек",
-      label: { ru: "вместо 2–3 мин", en: "down from 2–3 min" },
-    },
-    stack: ["RAG", "Qdrant", "LangChain", "Slack"],
-    image: caseImage("enterprise-rag"),
-    accent: "teal",
-  },
-  {
     id: "voice-clinic",
     industry: { ru: "Healthcare · сеть клиник", en: "Healthcare · clinic network" },
     title: {
@@ -108,25 +89,6 @@ export const CASE_STUDIES: CaseStudy[] = [
     accent: "amber",
   },
   {
-    id: "legal-ma",
-    industry: { ru: "Legal · M&A сделки", en: "Legal · M&A deals" },
-    title: {
-      ru: "Copilot для due diligence и red flags в договорах",
-      en: "Due diligence copilot and contract red flags",
-    },
-    summary: {
-      ru: "120-страничные SPA разбираются по рискам: сроки, штрафы, exclusivity, change of control.",
-      en: "120-page SPAs scanned for risk: deadlines, penalties, exclusivity, change of control.",
-    },
-    metric: {
-      value: "2 ч → 35 м",
-      label: { ru: "первичный review", en: "initial review" },
-    },
-    stack: ["RAG", "Claude", "PDF", "Notion"],
-    image: caseImage("legal-ma"),
-    accent: "rose",
-  },
-  {
     id: "ecom-telegram",
     industry: { ru: "E-commerce · D2C бренд", en: "E-commerce · D2C brand" },
     title: {
@@ -165,25 +127,6 @@ export const CASE_STUDIES: CaseStudy[] = [
     accent: "teal",
   },
   {
-    id: "support-sla",
-    industry: { ru: "Support · SaaS", en: "Support · SaaS" },
-    title: {
-      ru: "Контроль SLA в саппорте",
-      en: "Support SLA watchdog",
-    },
-    summary: {
-      ru: "Просроченные тикеты автоматически поднимаются в приоритет до нарушения SLA — менеджер видит риск в Slack.",
-      en: "Overdue tickets auto-escalate before SLA breaches — managers see risk in Slack.",
-    },
-    metric: {
-      value: "−35%",
-      label: { ru: "нарушений SLA", en: "SLA breaches" },
-    },
-    stack: ["Zendesk", "n8n", "Slack", "Rules"],
-    image: caseImage("support-sla"),
-    accent: "amber",
-  },
-  {
     id: "email-triage",
     industry: { ru: "Operations · входящий поток", en: "Operations · inbound queue" },
     title: {
@@ -201,25 +144,6 @@ export const CASE_STUDIES: CaseStudy[] = [
     stack: ["Email", "LLM", "n8n", "CRM"],
     image: caseImage("email-triage"),
     accent: "rose",
-  },
-  {
-    id: "slack-knowledge",
-    industry: { ru: "Enterprise · ~50 человек", en: "Enterprise · ~50 people" },
-    title: {
-      ru: "Slack-бот внутренних знаний и onboarding",
-      en: "Slack internal knowledge and onboarding bot",
-    },
-    summary: {
-      ru: "Wiki, Notion и Google Drive в одном ответе. Новый сотрудник не теряется в первую неделю.",
-      en: "Wiki, Notion, and Drive in one answer. New hires stop getting lost in week one.",
-    },
-    metric: {
-      value: "−50%",
-      label: { ru: "время на поиск", en: "search time" },
-    },
-    stack: ["RAG", "Slack", "Notion API", "Drive"],
-    image: caseImage("slack-knowledge"),
-    accent: "cyan",
   },
   {
     id: "crm-proposals",
@@ -241,25 +165,6 @@ export const CASE_STUDIES: CaseStudy[] = [
     accent: "violet",
   },
   {
-    id: "meeting-intel",
-    industry: { ru: "Remote · product-команда", en: "Remote · product team" },
-    title: {
-      ru: "Meeting intelligence для product-команды",
-      en: "Meeting intelligence for a product team",
-    },
-    summary: {
-      ru: "Транскрипт, решения, owners и задачи в Jira — без «кто что обещал на созвоне».",
-      en: "Transcripts, decisions, owners, and Jira tasks — no more «who promised what».",
-    },
-    metric: {
-      value: "−3,5 ч",
-      label: { ru: "ручных notes / нед", en: "manual notes / week" },
-    },
-    stack: ["Whisper", "Zoom", "Jira", "Notion"],
-    image: caseImage("meeting-intel"),
-    accent: "teal",
-  },
-  {
     id: "rfp-procurement",
     industry: { ru: "Procurement · тендеры", en: "Procurement · RFPs" },
     title: {
@@ -277,25 +182,6 @@ export const CASE_STUDIES: CaseStudy[] = [
     stack: ["PDF", "Excel", "LLM", "Sheets"],
     image: caseImage("rfp-procurement"),
     accent: "amber",
-  },
-  {
-    id: "churn-radar",
-    industry: { ru: "SaaS · subscription", en: "SaaS · subscription" },
-    title: {
-      ru: "Churn radar и playbooks для CS",
-      en: "Churn radar and CS playbooks",
-    },
-    summary: {
-      ru: "Сигналы usage + support tickets → приоритетный список клиентов «на грани» с готовым сценарием.",
-      en: "Usage plus support signals → prioritized at-risk list with ready playbooks.",
-    },
-    metric: {
-      value: "−11%",
-      label: { ru: "churn за квартал", en: "quarterly churn" },
-    },
-    stack: ["Product analytics", "LLM", "CRM", "Slack"],
-    image: caseImage("churn-radar"),
-    accent: "rose",
   },
   {
     id: "document-workflow",
@@ -355,25 +241,6 @@ export const CASE_STUDIES: CaseStudy[] = [
     accent: "violet",
   },
   {
-    id: "support-l1",
-    industry: { ru: "Support · SaaS", en: "Support · SaaS" },
-    title: {
-      ru: "L1 deflection: база знаний + agent handoff",
-      en: "L1 deflection: knowledge base plus agent handoff",
-    },
-    summary: {
-      ru: "Типовые тикеты закрываются ботом с логами; сложное уходит оператору с полным контекстом.",
-      en: "Routine tickets close with logs; complex ones reach agents with full context.",
-    },
-    metric: {
-      value: "~50%",
-      label: { ru: "deflection L1", en: "L1 deflection" },
-    },
-    stack: ["Zendesk", "RAG", "LLM", "Macros"],
-    image: caseImage("support-l1"),
-    accent: "amber",
-  },
-  {
     id: "real-estate-leads",
     industry: { ru: "Real Estate · девелопмент", en: "Real Estate · development" },
     title: {
@@ -410,25 +277,6 @@ export const CASE_STUDIES: CaseStudy[] = [
     stack: ["LMS", "Telegram", "Quiz", "Analytics"],
     image: caseImage("onboarding-academy"),
     accent: "cyan",
-  },
-  {
-    id: "mcp-dev-team",
-    industry: { ru: "DevTools · продуктовая команда", en: "DevTools · product team" },
-    title: {
-      ru: "MCP-сервер для внутренних API и документации",
-      en: "MCP server for internal APIs and docs",
-    },
-    summary: {
-      ru: "Разработчики вызывают корпоративные сервисы из Cursor и Claude Desktop без переключения контекста.",
-      en: "Developers call corporate services from Cursor and Claude Desktop without context switching.",
-    },
-    metric: {
-      value: "−26%",
-      label: { ru: "рутины в dev support", en: "dev support routine" },
-    },
-    stack: ["MCP", "FastAPI", "OpenAPI", "Cursor"],
-    image: caseImage("mcp-dev-team"),
-    accent: "teal",
   },
   {
     id: "marketplace-reports",
@@ -526,22 +374,136 @@ export const CASE_STUDIES: CaseStudy[] = [
     accent: "teal",
   },
   {
-    id: "client-knowledge-bot",
-    industry: { ru: "Consulting · B2B клиент", en: "Consulting · B2B client" },
+    id: "amo-followup",
+    industry: { ru: "Sales · AmoCRM", en: "Sales · AmoCRM" },
     title: {
-      ru: "Чат-бот на базе знаний клиента под NDA",
-      en: "NDA client knowledge chatbot",
+      ru: "Follow-up воронка в AmoCRM без ручных касаний",
+      en: "AmoCRM follow-up funnel without manual touches",
     },
     summary: {
-      ru: "Загрузили регламенты и FAQ — команда клиента задаёт вопросы в web-чате с цитатами из источников.",
-      en: "Uploaded policies and FAQs — client team queries a web chat with source citations.",
+      ru: "После сделки агент ставит задачу, пишет сообщение и двигает статус. Менеджер вмешивается только если лид ответил или завис.",
+      en: "After a deal the agent creates a task, drafts a message, and moves the status. Reps step in only if the lead replied or stalled.",
     },
     metric: {
-      value: "−32%",
-      label: { ru: "повторных вопросов", en: "repeat questions" },
+      value: "−2,5 ч",
+      label: { ru: "ручных касаний / день", en: "manual touches / day" },
     },
-    stack: ["RAG", "Private LLM", "PDF", "Web UI"],
-    image: caseImage("client-knowledge-bot"),
+    stack: ["AmoCRM", "n8n", "LLM", "Telegram"],
+    image: caseImage("amo-followup"),
+    accent: "violet",
+  },
+  {
+    id: "invoice-match",
+    industry: { ru: "Finance · сверка", en: "Finance · reconciliation" },
+    title: {
+      ru: "Сверка актов, счетов и оплат",
+      en: "Matching acts, invoices, and payments",
+    },
+    summary: {
+      ru: "PDF актов и выписки банка сходятся с 1C: расхождения уходят бухгалтеру списком, а не таблицей на весь день.",
+      en: "PDF acts and bank statements match against 1C; mismatches go to accounting as a short list, not an all-day spreadsheet.",
+    },
+    metric: {
+      value: "−5 ч",
+      label: { ru: "сверки / нед", en: "reconciliation / week" },
+    },
+    stack: ["OCR", "1C", "Python", "Excel"],
+    image: caseImage("invoice-match"),
+    accent: "amber",
+  },
+  {
+    id: "studio-booking-bot",
+    industry: { ru: "Fitness · студия", en: "Fitness · studio" },
+    title: {
+      ru: "Бот записи на занятия и продления абонемента",
+      en: "Class booking and membership renewal bot",
+    },
+    summary: {
+      ru: "Клиент выбирает слот, видит остаток посещений и получает напоминание. Администратор не переписывается в WhatsApp вручную.",
+      en: "Clients pick a slot, see remaining visits, and get a reminder. Front desk stops handling WhatsApp by hand.",
+    },
+    metric: {
+      value: "−40%",
+      label: { ru: "сообщений администратору", en: "front-desk messages" },
+    },
+    stack: ["Telegram", "Listok API", "n8n", "CRM"],
+    image: caseImage("studio-booking-bot"),
+    accent: "cyan",
+  },
+  {
+    id: "stock-reorder",
+    industry: { ru: "Retail · склад", en: "Retail · warehouse" },
+    title: {
+      ru: "Алерты по остаткам и черновик заказа поставщику",
+      en: "Stock alerts and a draft purchase order",
+    },
+    summary: {
+      ru: "Когда SKU падает ниже порога, в Telegram уходит список и черновик заказа. Закупщик только подтверждает.",
+      en: "When an SKU drops below threshold, Telegram gets a list and a draft PO. Purchasing only confirms.",
+    },
+    metric: {
+      value: "−1,5 дн",
+      label: { ru: "до заказа поставщику", en: "to supplier order" },
+    },
+    stack: ["Sheets", "n8n", "Telegram", "LLM"],
+    image: caseImage("stock-reorder"),
+    accent: "teal",
+  },
+  {
+    id: "faq-from-tickets",
+    industry: { ru: "Support · база знаний", en: "Support · knowledge base" },
+    title: {
+      ru: "FAQ из истории тикетов за неделю",
+      en: "FAQ built from a week of tickets",
+    },
+    summary: {
+      ru: "Повторяющиеся вопросы из Zendesk собираются в черновик статьи. Support правит формулировки, а не пишет с нуля.",
+      en: "Recurring Zendesk questions become a draft article. Support edits wording instead of writing from scratch.",
+    },
+    metric: {
+      value: "12 → 3",
+      label: { ru: "статьи / месяц", en: "articles / month effort" },
+    },
+    stack: ["Zendesk", "LLM", "Notion", "n8n"],
+    image: caseImage("faq-from-tickets"),
+    accent: "rose",
+  },
+  {
+    id: "weekly-metrics-digest",
+    industry: { ru: "Ops · руководство", en: "Ops · leadership" },
+    title: {
+      ru: "Еженедельный дайджест метрик в Telegram",
+      en: "Weekly metrics digest in Telegram",
+    },
+    summary: {
+      ru: "Понедельник: выручка, визиты, просрочки и аномалии одним сообщением. Руководитель не собирает отчёты из пяти таблиц.",
+      en: "Monday: revenue, visits, overdue items, and anomalies in one message. Leadership stops assembling five spreadsheets.",
+    },
+    metric: {
+      value: "−1,5 ч",
+      label: { ru: "сбора отчёта / нед", en: "report assembly / week" },
+    },
+    stack: ["Python", "Sheets", "Telegram", "LLM"],
+    image: caseImage("weekly-metrics-digest"),
+    accent: "amber",
+  },
+  {
+    id: "bitrix-lead-enrich",
+    industry: { ru: "B2B · Bitrix24", en: "B2B · Bitrix24" },
+    title: {
+      ru: "Обогащение лидов в Bitrix24 из открытых источников",
+      en: "Bitrix24 lead enrichment from public sources",
+    },
+    summary: {
+      ru: "Сайт, ИНН и соцсети подтягиваются в карточку до первого звонка. Менеджер не гуглит компанию вручную.",
+      en: "Website, tax ID, and socials land on the card before the first call. Reps stop googling the company by hand.",
+    },
+    metric: {
+      value: "−12 мин",
+      label: { ru: "на карточку лида", en: "per lead card" },
+    },
+    stack: ["Bitrix24", "Scraping", "LLM", "n8n"],
+    image: caseImage("bitrix-lead-enrich"),
     accent: "violet",
   },
 ];
