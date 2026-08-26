@@ -32,6 +32,25 @@ export const CASE_STUDIES: CaseStudy[] = [
     accent: "amber",
   },
   {
+    id: "telegram-rag-kb",
+    industry: { ru: "Компания · база знаний", en: "Company · knowledge base" },
+    title: {
+      ru: "RAG + Telegram-бот по базе знаний",
+      en: "RAG plus Telegram knowledge-base bot",
+    },
+    summary: {
+      ru: "Регламенты, FAQ и инструкции с Яндекс.Диска индексируются в RAG. Сотрудник спрашивает в Telegram — бот отвечает с цитатой из документа, без поиска по папкам и чатам.",
+      en: "Policies, FAQs, and SOPs from Yandex Disk go into RAG. Staff ask in Telegram — the bot answers with a document quote, no folder or chat search.",
+    },
+    metric: {
+      value: "~20 сек",
+      label: { ru: "вместо 10–15 мин поиска", en: "vs 10–15 min of search" },
+    },
+    stack: ["RAG", "Telegram", "Яндекс.Диск", "YandexGPT"],
+    image: caseImage("telegram-rag-kb"),
+    accent: "teal",
+  },
+  {
     id: "voice-clinic",
     industry: { ru: "Healthcare · сеть клиник", en: "Healthcare · clinic network" },
     title: {
