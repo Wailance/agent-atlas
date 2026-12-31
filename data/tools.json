@@ -12397,5 +12397,32 @@
     "featured": false,
     "addedAt": "2026-07-20",
     "pricing": "free"
+  },
+  {
+    "id": "linnex-contract-compare",
+    "name": "Linnex Contract Compare",
+    "repo": "zamb124/linnex-skills",
+    "url": "https://github.com/zamb124/linnex-skills",
+    "description": {
+      "ru": "Навык для ИИ-агента. Сопоставляет условия договора с решениями из памяти проекта и находит подтверждения в базе знаний через Linnex MCP. Текст навыка доступен по MIT. Для работы с данными нужны вход и права в Linnex.",
+      "en": "An agent skill for comparing contract terms with decisions in project memory and finding supporting evidence in the knowledge base via Linnex MCP. The skill is MIT licensed. Workspace data requires Linnex sign-in and permissions."
+    },
+    "categories": [
+      "mcp-skills"
+    ],
+    "tags": [
+      "agent-memory",
+      "agent-skills",
+      "claude-skills",
+      "linnex",
+      "mcp",
+      "rag",
+      "russian-language"
+    ],
+    "stars": 0,
+    "license": "MIT",
+    "featured": false,
+    "addedAt": "2026-12-31",
+    "pricing": "freemium"
   }
 ]
